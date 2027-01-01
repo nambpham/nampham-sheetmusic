@@ -1,0 +1,1660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <identification>
+    <rights>https://sites.google.com/view/nbpham-project</rights>
+    <encoding>
+      <software>MuseScore Studio 4.7.7</software>
+      <encoding-date>2026-12-31</encoding-date>
+      <supports element="accidental" type="yes"/>
+      <supports element="beam" type="yes"/>
+      <supports element="print" attribute="new-page" type="yes" value="yes"/>
+      <supports element="print" attribute="new-system" type="yes" value="yes"/>
+      <supports element="stem" type="yes"/>
+      </encoding>
+    <source>http://musescore.com/user/33662450/scores/7911122</source>
+    <miscellaneous>
+      <miscellaneous-field name="creationDate">2022-04-16</miscellaneous-field>
+      <miscellaneous-field name="mscVersion">4.70</miscellaneous-field>
+      <miscellaneous-field name="platform">Microsoft Windows</miscellaneous-field>
+      </miscellaneous>
+    </identification>
+  <defaults>
+    <scaling>
+      <millimeters>7</millimeters>
+      <tenths>40</tenths>
+      </scaling>
+    <page-layout>
+      <page-height>1596.57</page-height>
+      <page-width>1233.71</page-width>
+      <page-margins type="even">
+        <left-margin>85.7143</left-margin>
+        <right-margin>85.7143</right-margin>
+        <top-margin>85.7143</top-margin>
+        <bottom-margin>85.7143</bottom-margin>
+        </page-margins>
+      <page-margins type="odd">
+        <left-margin>85.7143</left-margin>
+        <right-margin>85.7143</right-margin>
+        <top-margin>85.7143</top-margin>
+        <bottom-margin>85.7143</bottom-margin>
+        </page-margins>
+      </page-layout>
+    <appearance>
+      <line-width type="light barline">1.8</line-width>
+      <line-width type="heavy barline">5.5</line-width>
+      <line-width type="beam">5</line-width>
+      <line-width type="bracket">4.5</line-width>
+      <line-width type="dashes">1</line-width>
+      <line-width type="enclosure">1</line-width>
+      <line-width type="ending">1.1</line-width>
+      <line-width type="extend">1</line-width>
+      <line-width type="leger">1.6</line-width>
+      <line-width type="pedal">1.1</line-width>
+      <line-width type="octave shift">1.1</line-width>
+      <line-width type="slur middle">2.1</line-width>
+      <line-width type="slur tip">0.5</line-width>
+      <line-width type="staff">1.1</line-width>
+      <line-width type="stem">1</line-width>
+      <line-width type="tie middle">2.1</line-width>
+      <line-width type="tie tip">0.5</line-width>
+      <line-width type="tuplet bracket">1</line-width>
+      <line-width type="wedge">1.2</line-width>
+      <note-size type="cue">70</note-size>
+      <note-size type="grace">70</note-size>
+      <note-size type="grace-cue">49</note-size>
+      </appearance>
+    <music-font font-family="Leland"/>
+    <word-font font-family="Edwin" font-size="10"/>
+    <lyric-font font-family="Edwin" font-size="10"/>
+    </defaults>
+  <credit page="1">
+    <credit-type>title</credit-type>
+    <credit-words default-x="616.86" default-y="1475.52" justify="center" valign="top" font-family="FreeSerif" font-size="22">Mưa đêm độc hành</credit-words>
+    </credit>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1148" default-y="1342.74" justify="right" valign="bottom" font-family="FreeSerif" font-size="12">Duy Hải</credit-words>
+    </credit>
+  <credit page="1">
+    <credit-type>rights</credit-type>
+    <credit-words default-x="616.86" default-y="85.71" justify="center" valign="bottom" font-size="9">https://sites.google.com/view/nbpham-project</credit-words>
+    </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name print-object="no">Piano</part-name>
+      <part-abbreviation print-object="no">Pno.</part-abbreviation>
+      <score-instrument id="P1-I1">
+        <instrument-name>Piano</instrument-name>
+        <instrument-sound>keyboard.piano</instrument-sound>
+        </score-instrument>
+      <midi-device id="P1-I1" port="1"></midi-device>
+      <midi-instrument id="P1-I1">
+        <midi-channel>1</midi-channel>
+        <midi-program>1</midi-program>
+        <volume>78.7402</volume>
+        <pan>0</pan>
+        </midi-instrument>
+      </score-part>
+    </part-list>
+  <part id="P1">
+    <measure number="1" width="316.73">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>50</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <top-system-distance>238.12</top-system-distance>
+          </system-layout>
+        </print>
+      <attributes>
+        <divisions>2</divisions>
+        <key>
+          <fifths>0</fifths>
+          </key>
+        <time symbol="cut">
+          <beats>2</beats>
+          <beat-type>2</beat-type>
+          </time>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+          </clef>
+        </attributes>
+      <note default-x="81.63" default-y="-20">
+        <rest/>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="99.63" default-y="-15"/>
+        </note>
+      <note default-x="230.92" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Lang</text>
+          </lyric>
+        </note>
+      <barline location="right">
+        <bar-style>light-light</bar-style>
+        </barline>
+      </measure>
+    <measure number="2" width="195.01">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-35"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">thang</text>
+          </lyric>
+        </note>
+      <note default-x="107.5" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">ngoài</text>
+          </lyric>
+        </note>
+      <note default-x="155.97" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">trời</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="3" width="183.7">
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-35"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">khuya</text>
+          </lyric>
+        </note>
+      <note default-x="107.5" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">hạt</text>
+          </lyric>
+        </note>
+      <note default-x="148.59" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">mưa</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="4" width="127.68">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m7">minor-seventh</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>8</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          </notations>
+        <lyric number="1" default-x="1.64" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">thưa.</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="5" width="189.17">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m6">minor-sixth</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
+      <note default-x="87.44" default-y="-20">
+        <rest/>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        </note>
+      <note default-x="137.41" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Mưa</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="6" width="227.64">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>135.52</system-distance>
+          </system-layout>
+        </print>
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="58.1" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="76.1" default-y="-35"/>
+        <stem>up</stem>
+        <lyric number="1" default-x="3.45" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">ơi!</text>
+          </lyric>
+        </note>
+      <note default-x="152.24" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">gợi</text>
+          </lyric>
+        </note>
+      <note default-x="192.84" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">lòng</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="7" width="188.87">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>G</root-step>
+          </root>
+        <kind>major</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-30">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-25"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">nhớ</text>
+          </lyric>
+        </note>
+      <note default-x="106.63" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">phút</text>
+          </lyric>
+        </note>
+      <note default-x="154.07" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">năm</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="8" width="126.65">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>D</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>8</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          </notations>
+        <lyric number="1" default-x="1.58" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">xưa.</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="9" width="286.57">
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
+      <note default-x="129.19" default-y="-20">
+        <rest/>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        </note>
+      <note default-x="206.98" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Đêm</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="10" width="232.56">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>D</root-step>
+          </root>
+        <kind text="m7">minor-seventh</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">nao</text>
+          </lyric>
+        </note>
+      <note default-x="86.76" default-y="-20">
+        <rest/>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        </note>
+      <note default-x="119.76" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">dìu</text>
+          </lyric>
+        </note>
+      <note default-x="153.71" default-y="-25">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">em</text>
+          </lyric>
+        </note>
+      <note default-x="197.75" default-y="-15">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-51.29" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">bước</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="11" width="233.4">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>135.52</system-distance>
+          </system-layout>
+        </print>
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>G</root-step>
+          </root>
+        <kind text="7">dominant</kind>
+        </harmony>
+      <note default-x="58.1" default-y="-20">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="76.1" default-y="-15"/>
+        <stem>down</stem>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">đi</text>
+          </lyric>
+        </note>
+      <note default-x="156.45" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">qua</text>
+          </lyric>
+        </note>
+      <note default-x="197.12" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">phố</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="12" width="243.2">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">dài</text>
+          </lyric>
+        </note>
+      <note default-x="90.08" default-y="-20">
+        <rest/>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        </note>
+      <note default-x="124.57" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">đường</text>
+          </lyric>
+        </note>
+      <note default-x="169.52" default-y="-30">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">in</text>
+          </lyric>
+        </note>
+      <note default-x="206.92" default-y="-20">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">bóng</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="13" width="186.46">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>F</root-step>
+          </root>
+        <kind>major</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-25">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-25"/>
+        <stem>up</stem>
+        <lyric number="1" default-x="2.72" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">đôi.</text>
+          </lyric>
+        </note>
+      <note default-x="110.85" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Nói</text>
+          </lyric>
+        </note>
+      <note default-x="150.18" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">cho</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="14" width="234.85">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>D</root-step>
+          </root>
+        <kind text="m7">minor-seventh</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">nhau</text>
+          </lyric>
+        </note>
+      <note default-x="90.08" default-y="-20">
+        <rest/>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        </note>
+      <note default-x="124.57" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">chỉ</text>
+          </lyric>
+        </note>
+      <note default-x="162.38" default-y="-55">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">một</text>
+          </lyric>
+        </note>
+      <note default-x="198.57" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">lời</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="15" width="164.37">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>E</root-step>
+          </root>
+        <kind text="7">dominant</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-45"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">thôi</text>
+          </lyric>
+        </note>
+      <note default-x="110.85" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <accidental>sharp</accidental>
+        <stem>up</stem>
+        <lyric number="1" default-y="-57.62" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">nhớ</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="16" width="172.5">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>135.52</system-distance>
+          </system-layout>
+        </print>
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="57.14" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>8</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          </notations>
+        <lyric number="1" default-x="1.58" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">mãi.</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="17" width="189.44">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>E</root-step>
+          </root>
+        <kind text="7">dominant</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
+      <note default-x="87.56" default-y="-20">
+        <rest/>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        </note>
+      <note default-x="137.6" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Đêm</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="18" width="189.77">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-35"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">nay</text>
+          </lyric>
+        </note>
+      <note default-x="107.65" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">còn</text>
+          </lyric>
+        </note>
+      <note default-x="154.6" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">mình</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="19" width="223.23">
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-35"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">tôi</text>
+          </lyric>
+        </note>
+      <note default-x="107.65" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">ngoài</text>
+          </lyric>
+        </note>
+      <note default-x="170.69" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">đường</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="20" width="127.85">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m7">minor-seventh</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>8</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          </notations>
+        <lyric number="1" default-x="1.58" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">khuya.</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="21" width="159.5">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m6">minor-sixth</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-35"/>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
+      <note default-x="107.65" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-53.1" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Đôi</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="22" width="219">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>135.52</system-distance>
+          </system-layout>
+        </print>
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="58.1" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="76.1" default-y="-35"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">chân</text>
+          </lyric>
+        </note>
+      <note default-x="151.62" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">gầy</text>
+          </lyric>
+        </note>
+      <note default-x="184.41" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">lê</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="23" width="178.43">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>G</root-step>
+          </root>
+        <kind>major</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-30">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-25"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">gót</text>
+          </lyric>
+        </note>
+      <note default-x="106.02" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">trên</text>
+          </lyric>
+        </note>
+      <note default-x="143.84" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">vĩa</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="24" width="125.92">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>D</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>8</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          </notations>
+        <lyric number="1" default-x="1.58" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">hè.</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="25" width="284.8">
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
+      <note default-x="128.43" default-y="-20">
+        <rest/>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        </note>
+      <note default-x="205.71" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Mưa</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="26" width="254.14">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>F</root-step>
+          </root>
+        <kind>major</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">rơi</text>
+          </lyric>
+        </note>
+      <note default-x="86.27" default-y="-20">
+        <rest/>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        </note>
+      <note default-x="119.06" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">đèn</text>
+          </lyric>
+        </note>
+      <note default-x="170.43" default-y="-25">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">khuya</text>
+          </lyric>
+        </note>
+      <note default-x="219.55" default-y="-15">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-56.37" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">hắt</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="27" width="263.96">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>135.52</system-distance>
+          </system-layout>
+        </print>
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>E</root-step>
+          </root>
+        <kind text="7">dominant</kind>
+        </harmony>
+      <note default-x="58.1" default-y="-20">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="76.1" default-y="-15"/>
+        <stem>down</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">hiu</text>
+          </lyric>
+        </note>
+      <note default-x="167.53" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Xoáy</text>
+          </lyric>
+        </note>
+      <note default-x="223.79" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">trong</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="28" width="254.5">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-50">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">hồn</text>
+          </lyric>
+        </note>
+      <note default-x="98.82" default-y="-20">
+        <rest/>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        </note>
+      <note default-x="137.19" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">tình</text>
+          </lyric>
+        </note>
+      <note default-x="175.97" default-y="-30">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">continue</beam>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">sầu</text>
+          </lyric>
+        </note>
+      <note default-x="214.34" default-y="-20">
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>1</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">lẽ</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="29" width="181.27">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>F</root-step>
+          </root>
+        <kind>major</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-25">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-25"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">loi</text>
+          </lyric>
+        </note>
+      <note default-x="121.93" default-y="-35">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">Gió</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="30" width="181.27">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>D</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-45">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-45"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">khuya</text>
+          </lyric>
+        </note>
+      <note default-x="121.93" default-y="-40">
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">buốt</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="31" width="181.27">
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>E</root-step>
+          </root>
+        <kind text="7">dominant</kind>
+        </harmony>
+      <note default-x="12.5" default-y="-55">
+        <pitch>
+          <step>B</step>
+          <octave>3</octave>
+          </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-55"/>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">lạnh</text>
+          </lyric>
+        </note>
+      <note default-x="121.93" default-y="-65">
+        <pitch>
+          <step>G</step>
+          <octave>3</octave>
+          </pitch>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-68.34" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">đìu</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="32" width="383.35">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>135.52</system-distance>
+          </system-layout>
+        </print>
+      <harmony font-family="FreeSerif" font-size="12" print-frame="no">
+        <root>
+          <root-step>A</root-step>
+          </root>
+        <kind text="m">minor</kind>
+        </harmony>
+      <note default-x="57.14" default-y="-60">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+          </pitch>
+        <duration>8</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations>
+          <tied type="start"/>
+          </notations>
+        <lyric number="1" default-x="1.58" default-y="-66.35" relative-y="-30">
+          <syllabic>single</syllabic>
+          <text font-family="FreeSerif" font-size="13">hiu.</text>
+          </lyric>
+        </note>
+      </measure>
+    <measure number="33" width="678.94">
+      <note default-x="12.5" default-y="-60">
+        <pitch>
+          <step>A</step>
+          <octave>3</octave>
+          </pitch>
+        <duration>6</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>half</type>
+        <dot default-x="30.5" default-y="-55"/>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop"/>
+          </notations>
+        </note>
+      <note default-x="442.04" default-y="-20">
+        <rest/>
+        <duration>2</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        </barline>
+      </measure>
+    </part>
+  </score-partwise>
